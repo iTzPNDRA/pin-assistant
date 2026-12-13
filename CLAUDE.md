@@ -1,15 +1,15 @@
 # pin-assistant
 
-Öffentliche Info- und Datenschutzseite für die Pinterest-App „Pandora Developments
-Pin Assistant“ (gehört zu software\pinterest-mcp). Pinterest verlangt beide Links im
+Öffentliche Info- und Datenschutzseite für die Pinterest-App „Pin Assistant“ (gehört zu software\pinterest-mcp). Pinterest verlangt beide Links im
 Developer-Portal. GitHub Pages: https://itzpndra.github.io/pin-assistant/
 
 ## Vokabular
 Datenschutzseite  datenschutz.html, zweisprachig (EN für Pinterest, DE).
 
 ## Wer entscheidet
-- Mensch: Inhalt der Rechtstexte, Verantwortlicher ist „Pandora Developments“, Kontakt
-  it@pandoradev.de. Kein Personenname auf der Seite (Wunsch des Inhabers, 2026-12-13).
+- Mensch: Inhalt der Rechtstexte. Betreiber ist „eine Privatperson“ (privates Hobbyprojekt,
+  keine Firma; „Pandora Developments“ gibt es nicht). Kontakt it@pandoradev.de.
+  Kein Personenname auf der Seite (Wunsch des Inhabers, 2026-12-13).
 
 ## Nicht
 - Personennamen oder Anschrift ergänzen ohne ausdrückliche Bitte.
